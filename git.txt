@@ -1,0 +1,5 @@
+git init
+git status
+git add . // track all the files 
+git commit -m "message jo bhi lihkna hai"
+git push -u origin main
